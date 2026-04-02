@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-vercel-dark text-vercel-text font-sans antialiased;
+  }
+
+  /* Tuỳ chỉnh thanh cuộn cho đẹp */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-vercel-dark;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-vercel-border rounded-full hover:bg-vercel-muted;
+  }
+}

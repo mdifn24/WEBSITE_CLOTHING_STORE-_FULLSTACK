@@ -1,0 +1,17 @@
+// Map theo chuẩn class ApiResponse.java của bạn
+export interface ApiResponse<T> {
+  success: boolean;
+  message: string;
+  data: T;
+}
+
+export interface PageResponse<T> {
+  content: T[];
+  totalElements: number;
+  totalPages: number;
+  size: number;
+  number: number;
+  last: boolean;
+  first: boolean;
+  empty: boolean;
+}

@@ -1,0 +1,72 @@
+# ==========================================
+# 1. IDE & Editors
+# ==========================================
+.vscode/
+.idea/
+*.swp
+*.orig
+*.iml
+*.iws
+.classpath
+.project
+.settings/
+
+# ==========================================
+# 2. Hệ điều hành & File tạm
+# ==========================================
+.DS_Store
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+*.tmp
+*.temp
+
+# ==========================================
+# 3. Logs & Cấu hình bảo mật
+# ==========================================
+*.log
+logs/
+.env
+.env.*
+!.env.example
+
+# ==========================================
+# 4. Backend (Spring Boot / Maven / Gradle)
+# ==========================================
+target/
+build/
+out/
+bin/
+*.class
+*.war
+*.zip
+*.tar.gz
+
+# Chặn mọi file .jar nhưng ngoại trừ Maven Wrapper để người khác có thể chạy build
+*.jar
+!**/mvnw
+!**/.mvn/wrapper/maven-wrapper.jar
+
+# JVM crash logs
+hs_err_pid*
+
+# ==========================================
+# 5. Frontend (ReactJS / Vite / Node)
+# ==========================================
+node_modules/
+dist/
+build/
+.eslintcache
+.stylelintcache
+.parcel-cache
+.next/
+.cache/
+
+# Test coverage
+coverage/
+
+# ==========================================
+# 6. Các file rác khác
+# ==========================================
+temp/
+tmp/
